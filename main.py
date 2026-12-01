@@ -6,7 +6,7 @@ Pure standard library. Deterministic: the same bytes on every run.
 
 import os
 
-LINE = "I bought a standing desk to be healthier. Now I just sit on a taller chair."
+LINE = "The washing machine beeped that it was done. That was Tuesday. The clothes are still in there."
 
 MAX_CHARS = 200
 
